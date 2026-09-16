@@ -90,7 +90,7 @@ export default function HomePage() {
                       {section.title}
                     </span>
                     <span className="text-brand-blue font-bold text-[9px] uppercase tracking-wider block mt-1">
-                      Coming Soon →
+                      
                     </span>
                   </div>
                 </Link>
