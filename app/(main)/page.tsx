@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export const metadata = {
   other: {
-    "business-profile-verification": "5HbV0_J23q2ETOewixyBcf0dmcAK_NQnf7qwkCR__9A",
+    "business-profile-verification": "qRZ364eokKFbwfc8HA9el9bBjo3SmuMknU0DSBU-YO8",
   },
 };
 
