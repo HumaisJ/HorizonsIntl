@@ -3,6 +3,12 @@ import { businessSections } from '@/lib/business-data';
 import { companyInfo } from '@/lib/company-info';
 import Link from "next/link";
 
+export const metadata = {
+  other: {
+    "business-profile-verification": "CVzBVA3QpGORbakCYuna7MVo_TavPmHKpy0A5pMkhnc",
+  },
+};
+
 export default function HomePage() {
   return (
     <main className="scroll-smooth bg-white dark:bg-slate-900 transition-colors duration-300">
